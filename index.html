@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=`, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Rating</title>
+</head>
+<body>
+     <main class="content">
+        <div class="container">
+            <div class="rating">
+                <span class="star_holder">
+                    <img src="assets/star.svg" alt="star">
+                </span>
+                <div class="container_body">
+                    <h1 class="container_title">How did we do?</h1>
+                    <p class="container_text">
+                        Please let us know how we did with your support request. 
+                        All feedback is appreciated to help us improve our offering!
+                    </p>
+                    <ul class="rating_list">
+                        <li class="rating_list_item">1</li>
+                        <li class="rating_list_item">2</li>
+                        <li class="rating_list_item">3</li>
+                        <li class="rating_list_item">4</li>
+                        <li class="rating_list_item">5</li>
+                    </ul>
+                    <button type="submit" class="btn_submit">
+                        submit
+                    </button>
+                </div>
+            </div>
+            <div class="result">
+                <img src="assets/terminal.svg" alt="terminal">
+                <span class="rating_text">You selected <span id="users_rating"></span> out of 5</span>
+                <h2 class="container_title">Thank you!</h2>
+                <p class="container_text">
+                    We appreciate you taking the time to give a rating. 
+                    If you ever need more support, don’t hesitate to get in touch!
+                </p>
+            </div>
+        </div>
+     </main>
+     <script src="script.js"></script>
+</body>
+</html>
